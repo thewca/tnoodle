@@ -82,10 +82,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-1.0.2.tgz#bbe12dca5b4ef983a0d0af4b07b9bc90ea0ababa"
   integrity sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==
 
-"@cubing/icons@^3.0.5":
-  version "3.0.5"
-  resolved "https://registry.yarnpkg.com/@cubing/icons/-/icons-3.0.5.tgz#10ab68657ebf33a6c3883260ea95db46dd9d2f51"
-  integrity sha512-LA3BW9vf012HSN1FyeKXuDnOOnMeUXDDaXfAn4V9l06BFeMaHWiQGFF1Zod22r24TG/imQVhl4env1+jpkDzAw==
+"@cubing/icons@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@cubing/icons/-/icons-3.1.0.tgz#7cac380dc9c3d6d206cac4c65f009cc3f17381a7"
+  integrity sha512-rHyy/a0GWEUmOUw1Fr+e05aZn0KUGJnUcGlez2NVsVQRazSpR/Rv+dfcTEvSXVYvgHqEG8VvMT0JuT+tL1mXMQ==
 
 "@emnapi/core@2.0.0-beta.2":
   version "2.0.0-beta.2"
