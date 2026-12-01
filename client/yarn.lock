@@ -274,10 +274,10 @@
   dependencies:
     "@swc/helpers" "^0.5.0"
 
-"@redocly/cli@^2.83.0":
-  version "2.83.0"
-  resolved "https://registry.yarnpkg.com/@redocly/cli/-/cli-2.83.0.tgz#d60e02a47892ba027a5fa4535d88c5c05c350e6b"
-  integrity sha512-wH4JzRiNm38NDScf2B7oT7QmE2Wpa7q+Wnzt0L02rKxdgldAA8QLD6F1IDs+izSeJzLW2sGeygwO71Wn074oqQ==
+"@redocly/cli@^2.84.0":
+  version "2.84.0"
+  resolved "https://registry.yarnpkg.com/@redocly/cli/-/cli-2.84.0.tgz#34d49716035ba7b90d4bfad38b15c0c4e14083b8"
+  integrity sha512-0RmjaLv9QrydTLMEKXvQTasLy4uFQRbrAIwjgRhOB1uiI3O3H7AbEmSIyvHh3r7ARx/bm9+uD154jmh+HfBG0Q==
 
 "@reduxjs/toolkit@^2.15.0":
   version "2.15.0"
