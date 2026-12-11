@@ -79,7 +79,7 @@
         "prettier": "^3.10.1",
         "typescript": "^6.0.3",
         "update-browserslist-db": "^1.4.0",
-        "vite": "^8.3.8",
+        "vite": "^8.4.0",
         "vitest": "^5.1.0"
     },
     "packageManager": "yarn@1.22.22"
