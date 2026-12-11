@@ -435,9 +435,9 @@
     "@babel/runtime" "^7.12.5"
 
 "@testing-library/user-event@^14":
-  version "14.6.13"
-  resolved "https://registry.yarnpkg.com/@testing-library/user-event/-/user-event-14.6.13.tgz#00a33d2a57730090336f0d7cbd11aa72968c2a5a"
-  integrity sha512-2LVZGptuB5un1Cu/u31o9adkCwbsUTMp4B4p04xupI7uobvTIpgKidSdShqZiReo/mQmvR9xjgdgTgge4oAbYA==
+  version "14.6.15"
+  resolved "https://registry.yarnpkg.com/@testing-library/user-event/-/user-event-14.6.15.tgz#a8bdf255c6bc47ad626573718fdcf9a1aed325ea"
+  integrity sha512-f4UV7aw+F+5JjUPQ+sGeNmh6DH5N0Op2RpGkNfkJszC/sWLOIwCNaicdzR0xz5cb1GXbQwz/cWPm8XBmALkcHQ==
 
 "@types/aria-query@^5.0.1":
   version "5.0.1"
