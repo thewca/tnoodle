@@ -75,7 +75,7 @@ const SideBar = () => {
             return;
         }
 
-        const wcaToken = oidcAuth.user!.access_token;
+        const wcaToken = oidcAuth.user?.access_token;
         configure({ auth: { bearer: wcaToken } });
 
         if (!me) {
@@ -225,7 +225,7 @@ const SideBar = () => {
                 let cachedBestMbldAttempt = cachedObject.bestMbldAttempt;
                 dispatch(setBestMbldAttempt(cachedBestMbldAttempt));
             } else if (!!backendWcifVersion) {
-                const wcaToken = oidcAuth.user!.access_token;
+                const wcaToken = oidcAuth.user?.access_token;
                 configure({ auth: { bearer: wcaToken } });
 
                 setLoadingCompetitionInfo(true);
