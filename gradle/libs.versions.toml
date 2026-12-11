@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ktor = "3.6.2"
 kotless = "0.1.6"
 junit-jupiter = "5.14.5"
