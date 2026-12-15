@@ -2,16 +2,50 @@ import { BASE_PATH } from "../../paths";
 import { type OidcClientSettings, User } from "oidc-client-ts";
 import { getQueryParameter } from "../util/query.param.util";
 import { configure } from "./wca.ts";
+import type { AuthContextProps } from "react-oidc-context";
+
+export const STORAGE_MODE_KEY = "_oidc_login_mode";
+export const OIDC_MODE_STAGING = "staging";
 
 export function isUsingStaging() {
-    return getQueryParameter("staging") === "true";
+    const normalizedPath = window.location.pathname.replace(/\/$/, "");
+
+    // The normal use case is that staging login mode should only be communicated
+    //   via query parameters. So we remove the local storage key by default.
+    // Only the OAuth login, which gets redirected to a different path (not BASE_PATH)
+    //   should communicate staging mode via local storage. This is because the OAuth login flow
+    //   cannot persist query parameters across server boundaries and redirects.
+    if (normalizedPath === BASE_PATH) {
+        localStorage.removeItem(STORAGE_MODE_KEY);
+    }
+
+    return (
+        localStorage[STORAGE_MODE_KEY] === OIDC_MODE_STAGING ||
+        getQueryParameter(OIDC_MODE_STAGING) === "true"
+    );
 }
 
-export interface CustomAuthState {
+interface CustomAuthState {
     returnSearch?: string;
 }
 
+export function loginWithMode(authContext: AuthContextProps) {
+    if (isUsingStaging()) {
+        localStorage[STORAGE_MODE_KEY] = OIDC_MODE_STAGING;
+    }
+
+    return authContext.signinRedirect({
+        state: {
+            returnSearch: window.location.search,
+        } satisfies CustomAuthState,
+    });
+}
+
 export function gotoPreLoginPath(user?: User) {
+    // This callback is invoked after OIDC has completed the internal login flow,
+    //   so it is safe to remove our OIDC mode flag from local storage now.
+    localStorage.removeItem(STORAGE_MODE_KEY);
+
     const customState = user?.state as CustomAuthState | undefined;
     const restoredSearch = customState?.returnSearch ?? "";
 

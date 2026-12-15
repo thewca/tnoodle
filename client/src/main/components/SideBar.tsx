@@ -26,7 +26,7 @@ import type { Wcif } from "../api/wca.schemas";
 import { setShowColorPicker } from "../redux/slice/SettingsSlice";
 import type { CompetitionSummary, User } from "../api/wca.schemas";
 import { useAuth } from "react-oidc-context";
-import type { CustomAuthState } from "../api/wca.oidc";
+import { loginWithMode } from "../api/wca.oidc";
 import { client as wcaClient, configure } from "../api/wca";
 
 const SideBar = () => {
@@ -283,31 +283,18 @@ const SideBar = () => {
     const logInButton = () => {
         return (
             <div className="vstack gap-2">
-                {oidcAuth.isAuthenticated ? (
-                    <button
-                        type="button"
-                        className="btn btn-primary btn-lg"
-                        onClick={() => oidcAuth.removeUser()}
-                        disabled={generatingScrambles}
-                    >
-                        Log Out
-                    </button>
-                ) : (
-                    <button
-                        type="button"
-                        className="btn btn-primary btn-lg"
-                        onClick={() =>
-                            oidcAuth.signinRedirect({
-                                state: {
-                                    returnSearch: window.location.search,
-                                } satisfies CustomAuthState,
-                            })
-                        }
-                        disabled={generatingScrambles}
-                    >
-                        Log In
-                    </button>
-                )}
+                <button
+                    type="button"
+                    className="btn btn-primary btn-lg"
+                    onClick={() =>
+                        oidcAuth.isAuthenticated
+                            ? oidcAuth.removeUser()
+                            : loginWithMode(oidcAuth)
+                    }
+                    disabled={generatingScrambles}
+                >
+                    Log {oidcAuth.isAuthenticated ? "Out" : "In"}
+                </button>
                 {!!me && (
                     <p className="text-white">
                         Welcome, {me.name}.
