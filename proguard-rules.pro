@@ -17,7 +17,7 @@
 -keep class kotlin.text.RegexOption { *; }
 -keep class io.ktor.serialization.kotlinx.json.KotlinxSerializationJsonExtensionProvider { *; }
 -keep class io.netty.util.concurrent.** { *; }
--keep class com.itextpdf.kernel.utils.RegisterDefaultDiContainer { *; }
+-keep class com.itextpdf.**.RegisterDefaultDiContainer { *; }
 
 # CSS rendering uses reflection black magic, so static bytecode optimisers need a little help
 -keep class org.apache.batik.css.parser.** { *; }
