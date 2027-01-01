@@ -783,6 +783,11 @@ chalk@^4.1.2:
     ansi-styles "^4.1.0"
     supports-color "^7.1.0"
 
+character-entities@^2.0.2:
+  version "2.0.2"
+  resolved "https://registry.yarnpkg.com/character-entities/-/character-entities-2.0.2.tgz#2d09c2e72cd9523076ccb21157dff66ad43fcc22"
+  integrity sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ==
+
 ci-info@^4.2.0:
   version "4.4.0"
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.4.0.tgz#7d54eff9f54b45b62401c26032696eb59c8bd18c"
@@ -1289,14 +1294,15 @@ js-tokens@^10.0.0:
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-4.0.0.tgz#19203fb59991df98e3a287050d4647cdeaf32499"
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
-jsdom@^31.1.0:
-  version "31.1.0"
-  resolved "https://registry.yarnpkg.com/jsdom/-/jsdom-31.1.0.tgz#362eb927dad46352f4a6abc978f2f25b9f866023"
-  integrity sha512-as/5l6LvvkNodvftPSSdEC3S5kcM5SUi6YV9fl7DnXaAEninZ/qtTfqRu8t7y/KAafQSzdqoCf0YjucP7UHEvA==
+jsdom@^31.3.0:
+  version "31.3.0"
+  resolved "https://registry.yarnpkg.com/jsdom/-/jsdom-31.3.0.tgz#a356dd94a343d959be247566db45c26e3b459aa5"
+  integrity sha512-hyf2HAV7ephSEDFJmJDEgNqPb303dTULcAgSJWnbNMzSd1Rcaj/CNZ6NUKnA3b59WvlMnq4jufTJ1x9TNY1fmQ==
   dependencies:
     "@exodus/bytes" "^1.16.0"
     bcp-47 "^3.0.1"
     bcp-47-match "^3.0.0"
+    character-entities "^2.0.2"
     data-urls "^8.0.0"
     decimal.js "^10.6.0"
     html-encoding-sniffer "^7.0.0"
@@ -1305,12 +1311,12 @@ jsdom@^31.1.0:
     parse5 "^8.1.1"
     parse5-parser-stream "^8.1.1"
     saxes "^6.0.0"
-    tough-cookie "^6.1.0"
+    tough-cookie "^6.1.1"
     undici "^8.14.1"
     w3c-xmlserializer "^6.0.0"
     webidl-conversions "^8.0.1"
     whatwg-mimetype "^5.0.0"
-    whatwg-url "^17.3.1"
+    whatwg-url "^17.3.2"
     xml-name-validator "^5.0.0"
 
 jwt-decode@^4.0.0:
@@ -1914,10 +1920,10 @@ tldts@^7.0.5:
   dependencies:
     tldts-core "^7.4.19"
 
-tough-cookie@^6.1.0:
-  version "6.1.0"
-  resolved "https://registry.yarnpkg.com/tough-cookie/-/tough-cookie-6.1.0.tgz#eafa6e331d2b948cdd73d75ee1190cb5a8f0df0d"
-  integrity sha512-FTxc8u8Kl2tz0Lat1u8ksvcy8bwHRyEMawwTWybo51JqaC6O7SvfuhAKg+Ld6VqyIe2QRJBzY9HA7y2WyFRT2w==
+tough-cookie@^6.1.0, tough-cookie@^6.1.1:
+  version "6.1.1"
+  resolved "https://registry.yarnpkg.com/tough-cookie/-/tough-cookie-6.1.1.tgz#0a1274c37f7a46fcc5ababe3293ea767e12d80cd"
+  integrity sha512-rc1lW5ADTz0l5vDXcz/9SU9ud2n5c3eNyDHOaQjf1Qxiu6F4s/DcyCDRsRQ1E2jrgxrS9ig3WhK50nZtuoQ0Dw==
   dependencies:
     tldts "^7.0.5"
 
@@ -2050,10 +2056,10 @@ whatwg-mimetype@^5.0.0:
   resolved "https://registry.yarnpkg.com/whatwg-mimetype/-/whatwg-mimetype-5.0.0.tgz#d8232895dbd527ceaee74efd4162008fb8a8cf48"
   integrity sha512-sXcNcHOC51uPGF0P/D4NVtrkjSU2fNsm9iog4ZvZJsL3rjoDAzXZhkm2MWt1y+PUdggKAYVoMAIYcs78wJ51Cw==
 
-whatwg-url@^17.1.2, whatwg-url@^17.3.1:
-  version "17.3.1"
-  resolved "https://registry.yarnpkg.com/whatwg-url/-/whatwg-url-17.3.1.tgz#f246d1f394fe4b5980629c0ec4f1b2994a2d7ab3"
-  integrity sha512-PjZzw+QY5MEyuQkR+i/QYIEUk7/27xBTibgmox/azhKrvn/UzcZrIIE3JvLl7KHCD3LmIvUmkbvdLlSbyLRbLw==
+whatwg-url@^17.1.2, whatwg-url@^17.3.2:
+  version "17.3.2"
+  resolved "https://registry.yarnpkg.com/whatwg-url/-/whatwg-url-17.3.2.tgz#d90de58fbd99c02816a0708399f47c239c3f5bc2"
+  integrity sha512-geKklwTwLAni5atRuPoIyfEM4UnKir8/tK6UuloFwdtsZzf/7AHzqlKg0CAuY+ofhevq26WEub66RWVn9TTAAg==
   dependencies:
     "@exodus/bytes" "^1.16.0"
     tr46 "^7.0.0"
