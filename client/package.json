@@ -78,7 +78,7 @@
         "msw": "^3.0.10",
         "prettier": "^3.10.2",
         "typescript": "^6.0.3",
-        "update-browserslist-db": "^1.4.0",
+        "update-browserslist-db": "^1.4.1",
         "vite": "^8.4.2",
         "vitest": "^5.1.0"
     },
