@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-ktor = "3.6.2"
+ktor = "3.6.3"
 kotless = "0.1.6"
 junit-jupiter = "5.14.5"
 batik = "1.20"
